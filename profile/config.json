@@ -1,0 +1,54 @@
+{
+  "username": "loctetgenius221",
+  "headerName": "MOUSSA",
+  "role": "Développeur web et mobile : des sites qui marquent, puis qui convertissent",
+  "location": "Dakar, Sénégal",
+  "photo": "profile/avatar.webp",
+  "photoCrop": { "left": 190, "top": 40, "size": 420 },
+  "about": [
+    { "message": "met en ligne moussasagna.online, portfolio immersif", "date": "déc. 2026" },
+    { "message": "conçoit Keur Démo, un concept de site immersif (Astro, GSAP)", "date": "déc. 2026" },
+    { "message": "construit Fp-visites, SaaS de contrôle d'accès par lecture MRZ", "date": "nov. 2026" },
+    { "message": "commence le développement web avec Simplon Sénégal", "date": "2024" }
+  ],
+  "stack": [
+    "Vue", "TypeScript", "JavaScript", "Tailwind CSS", "GSAP", "Three.js", "Astro", "Vite",
+    "Flutter", "Dart", "Laravel", "PHP", "Python", "Node.js", "Git", "Figma"
+  ],
+  "projects": [
+    {
+      "name": "Sàmm",
+      "repo": "samm",
+      "description": "PWA qui aide à repérer les arnaques au mobile money au Sénégal.",
+      "language": "TypeScript",
+      "tags": ["PWA", "hackathon", "sécurité"]
+    },
+    {
+      "name": "Fp-visites API",
+      "repo": "gestion-visite-ocr-api",
+      "description": "SaaS de contrôle d'accès des accueils : lecture des pièces d'identité.",
+      "language": "Python",
+      "tags": ["SaaS", "OCR", "MRZ"]
+    },
+    {
+      "name": "PGDE mobile",
+      "repo": "pgde_app",
+      "description": "Demandes d'emploi du Ministère de la Fonction publique, sur mobile.",
+      "language": "Dart",
+      "tags": ["Flutter", "Android", "iOS"]
+    },
+    {
+      "name": "Sunu Hub",
+      "repo": "sunu-hub",
+      "description": "Front-end d'une plateforme en Vue 3, installable comme une application.",
+      "language": "Vue",
+      "tags": ["Vue 3", "Tailwind", "PWA"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://moussasagna.online" },
+    { "label": "Instagram", "icon": "instagram", "url": "https://www.instagram.com/moussasagna.dev/" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/moussa-sagna-d%C3%A9veloppeur-fullstack-simplon" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/loctetgenius221" }
+  ]
+}
