@@ -63,7 +63,7 @@ const cc = user.contributionsCollection;
 const data = {
   fetchedAt: new Date().toISOString(),
   stats: {
-    commits: cc.totalCommitContributions + cc.restrictedContributionsCount,
+    commits: cc.totalCommitContributions, // commits publics ; le privé n'est compté que dans le calendrier
     pullRequests: user.pullRequests.totalCount,
     issues: user.issues.totalCount,
     stars: repos.reduce((s, r) => s + r.stargazerCount, 0),
